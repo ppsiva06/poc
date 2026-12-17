@@ -1488,3 +1488,19 @@ body{font-family:var(--ms-font);color:var(--ms-ink);-webkit-font-smoothing:antia
 }
 
 }
+
+
+/* Supplied MegSoft identity: use the actual brand artwork asset in every Brand instance. */
+.logo-brand{min-width:0!important;gap:0!important}
+.megsoft-original-logo{display:block;width:clamp(245px,26vw,360px);height:auto;max-height:76px;object-fit:contain;object-position:left center}
+.mega-header .megsoft-original-logo{width:clamp(250px,27vw,365px);max-height:78px}
+.mega-footer .logo-brand{display:inline-flex;width:fit-content;max-width:100%;padding:9px 12px;background:#fff;border:1px solid #e5edf2}
+.mega-footer .megsoft-original-logo{width:min(330px,100%);max-height:74px}
+@media(max-width:700px){
+ .mega-header .logo-brand{min-width:0!important;max-width:calc(100vw - 135px)}
+ .mega-header .megsoft-original-logo{width:clamp(205px,59vw,265px);max-height:58px}
+ .mega-footer .megsoft-original-logo{width:min(290px,72vw);max-height:62px}
+}
+@media(prefers-reduced-motion:reduce){
+ .mega-nav,.mega-nav.open{transition:none!important}
+}
