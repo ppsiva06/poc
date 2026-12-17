@@ -2096,3 +2096,44 @@ body:has(.mega-nav.open){overflow:hidden!important}
   .mega-projects{padding-left:12px!important;padding-right:12px!important}
   .mega-projects article{padding:19px 15px!important}
 }
+
+
+/* Refined motion system: restrained, directional reveals with predictable rhythm. */
+.scroll-reveal{
+  opacity:0;
+  transform:translate3d(0,24px,0);
+  transition:opacity .68s cubic-bezier(.22,.7,.2,1),
+             transform .78s cubic-bezier(.22,.7,.2,1);
+  transition-delay:var(--reveal-delay,0ms);
+  backface-visibility:hidden;
+}
+.scroll-reveal.reveal-from-bottom{transform:translate3d(0,28px,0)}
+.scroll-reveal.reveal-from-top{transform:translate3d(0,-24px,0)}
+.scroll-reveal.reveal-from-left{transform:translate3d(-26px,8px,0)}
+.scroll-reveal.reveal-from-right{transform:translate3d(26px,8px,0)}
+.scroll-reveal.scroll-in-view{opacity:1;transform:translate3d(0,0,0)}
+/* Keep related cards feeling like one composed group, not a cascade of effects. */
+.mega-service-grid article,.mega-engagement article,.mega-industries-page article,
+.mega-projects article,.mega-process article,.mega-principles article{
+  transition:box-shadow .28s ease,border-color .28s ease,transform .28s ease;
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .mega-service-grid article:hover,.mega-engagement article:hover,
+  .mega-industries-page article:hover,.mega-projects article:hover,
+  .mega-process article:hover,.mega-principles article:hover{
+    transform:translateY(-3px);
+  }
+}
+@media(max-width:700px){
+  .scroll-reveal{transition-duration:.55s}
+  .scroll-reveal.reveal-from-left{transform:translate3d(-14px,8px,0)}
+  .scroll-reveal.reveal-from-right{transform:translate3d(14px,8px,0)}
+  .scroll-reveal.reveal-from-top{transform:translate3d(0,-14px,0)}
+  .scroll-reveal.reveal-from-bottom{transform:translate3d(0,16px,0)}
+}
+@media(prefers-reduced-motion:reduce){
+  .scroll-reveal,.scroll-reveal.reveal-from-left,.scroll-reveal.reveal-from-right,
+  .scroll-reveal.reveal-from-top,.scroll-reveal.reveal-from-bottom{
+    opacity:1!important;transform:none!important;transition:none!important;
+  }
+}
