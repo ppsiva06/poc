@@ -27,3 +27,98 @@
 .outcomes-grid h3{font:700 18px Manrope;margin:10px 0 7px;color:var(--ink)}
 .outcomes-grid p{font-size:11px;line-height:1.7;color:var(--muted);margin:0;max-width:520px}
 @media(max-width:650px){.outcomes{padding:65px 7%;grid-template-columns:1fr;gap:25px}}
+
+/* MEGAN SOFT — enterprise brand system v2 */
+:root{--ink:#101e32;--navy:#09192d;--blue:#4267f5;--teal:#b6f36a;--muted:#65758a;--line:#dce4eb;--soft:#f2f5f7}
+body{background:#fff;color:var(--ink)}
+.header{height:88px;padding:0 6.5%;background:rgba(255,255,255,.94);backdrop-filter:blur(16px);border-bottom:1px solid #e7edf1}
+.brand{font-size:14px;letter-spacing:.12em}.brand-icon{font-size:39px;color:#385cf2}.brand-icon span{color:#86b941}
+.nav{gap:clamp(14px,2vw,29px)}.nav>a:not(.button){font-size:11px;font-weight:600;color:#46566c}.nav>a.active{color:#3658e8}
+.button{background:#3e5ff0;border-radius:2px;padding:16px 20px;font-size:11px;letter-spacing:.02em;box-shadow:0 7px 18px #3658e822}.button:hover{background:#2746d1}
+.tag{font-size:9px;letter-spacing:.19em;color:#3f5ce4}.tag i{background:#8bc84a;box-shadow:0 0 0 4px #8bc84a22}
+.hero{min-height:760px;padding:165px 8% 100px;grid-template-columns:1.05fr .95fr;background:#0b1b30;color:#fff;isolation:isolate}
+.hero:before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 77% 45%,#1d3c5d 0%,transparent 42%),linear-gradient(120deg,#09192d 0%,#0e2741 62%,#102b42 100%)}
+.hero:after{content:"";position:absolute;z-index:-1;right:-10%;top:-30%;width:75%;height:150%;border:1px solid #ffffff12;border-radius:50%;transform:rotate(-22deg);box-shadow:0 0 0 50px #ffffff05,0 0 0 100px #ffffff04}
+.hero .tag{color:#c3d0df}.hero .tag i{background:var(--teal);box-shadow:0 0 0 4px #b6f36a1f}
+.hero h1{font-size:clamp(57px,7vw,94px);line-height:.99;letter-spacing:-.085em;color:#fff;margin:30px 0 24px;max-width:780px}
+.hero h1 em{color:var(--teal);font-style:normal}
+.hero-copy>p{max-width:520px;font-size:15px;line-height:1.9;color:#b7c7d8}
+.hero .button{background:var(--teal);color:#10243a;box-shadow:none}.hero .button:hover{background:#d0ff8d}
+.hero .underlink{color:#e1eaf2}.hero-trust{color:#aebfd0}.hero-trust svg{color:var(--teal)}
+.hero-art{min-height:500px}
+.art-caption,.art-foot{color:#a8b9c9}.art-caption{width:100%;display:flex;justify-content:space-between}
+.art-canvas{width:min(440px,100%);filter:drop-shadow(0 20px 50px #0003)}
+.art-ring{border-color:#ffffff26}.ring2{border-color:#b6f36a66}.ring3{border-color:#4267f5}
+.art-core{width:122px;height:122px;background:linear-gradient(145deg,#baf66e,#72c5a0);color:#0a2034;box-shadow:0 0 0 14px #b6f36a15,0 0 75px #b6f36a35;font-size:44px}
+.art-core span{color:#3158e6}
+.art-node{background:#142f49;border:1px solid #ffffff27;color:#e9f0f5;box-shadow:0 12px 35px #0004;border-radius:3px;padding:13px 16px;backdrop-filter:blur(12px)}
+.art-node svg{color:var(--teal)}.n1{top:7%;left:27%}.n2{right:-1%;top:44%}.n3{bottom:8%;left:34%}.n4{left:-2%;top:45%}
+.hero-bottom{border-color:#ffffff26;color:#9eafc0;bottom:28px}.hero-bottom span:last-child{color:var(--teal)}
+.brand-strip{padding:23px 8%;display:flex;align-items:center;justify-content:space-between;gap:18px;background:#dff0e5;color:#102a3b}
+.brand-strip span{font-size:8px;font-weight:700;letter-spacing:.16em;color:#536c68}.brand-strip b{font:700 13px Manrope;letter-spacing:.06em}.brand-strip i{font-style:normal;color:#6f9a55}
+.proof{background:#10263e;padding:34px 8%;grid-template-columns:repeat(4,1fr) 1.3fr}
+.proof b{color:var(--teal);font-size:39px}.proof small{font-size:10px;line-height:1.5;color:#d2deea}
+.position{padding:120px 10%;background:#fff}
+.position h2,.section-top h2,.sector-preview h2,.engagement h2,.about h2,.contact h2{font-size:clamp(40px,4.5vw,60px);letter-spacing:-.075em}
+.position h2 em,.section-top h2 em{color:#4267f5}
+.model{background:#f0f3f5;padding-top:115px;padding-bottom:115px}
+.model-grid{gap:12px}
+.model-grid article{min-height:320px;padding:30px;background:#fff;border:1px solid #e0e6e9;border-radius:3px;box-shadow:0 12px 35px #10263e08}
+.model-grid article:hover{border-color:#8dbb63;box-shadow:0 22px 45px #10263e14;transform:translateY(-7px)}
+.model-card-top span{color:#5874e7}.model-card-top svg{color:#73a942}
+.model-grid h3{font-size:23px;letter-spacing:-.04em}
+.model-grid p{font-size:13px;line-height:1.85}
+.model-grid small{font-size:9px;letter-spacing:.04em}
+.model-grid article>a{color:#3d5ee8}
+.model-bottom{background:#dff0e5;border-left:3px solid #8fc657;padding:22px 25px}
+.model-bottom b{font-size:14px}.model-bottom span{font-size:10px}
+.outcomes{padding:110px 10%;background:#fff}
+.outcomes-head h2{font-size:clamp(38px,4.4vw,58px);letter-spacing:-.075em}
+.outcomes-grid article{padding:25px 8px}
+.outcomes-grid h3{font-size:20px;letter-spacing:-.04em}
+.cap-preview{padding:115px 10%}
+.cap-list>a{padding:27px 12px;grid-template-columns:55px 42px 1fr 1.2fr 20px}
+.cap-list b{font-size:19px;letter-spacing:-.03em}
+.cap-list small{font-size:12px}
+.sector-preview{padding:110px 10%;background:#0b1b30;position:relative;overflow:hidden}
+.sector-preview:after{content:"M";position:absolute;right:3%;bottom:-35%;font:800 430px Manrope;color:#ffffff08;pointer-events:none}
+.sector-preview>div{position:relative;z-index:1}
+.sector-preview h2{color:#fff}.sector-preview h2 em{color:var(--teal)}
+.sector-list>a{font-size:15px;padding:21px 5px}
+.credential{border:1px solid #dce5e8;background:#f8faf9;padding:30px;border-radius:3px}
+.credential-mark{background:#e3f0e8;color:#204b40}
+.page-intro{padding:175px 10% 85px;background:#0b1b30;border:0;position:relative;overflow:hidden;color:#fff}
+.page-intro:after{content:"";position:absolute;right:4%;top:-75%;width:530px;height:530px;border:1px solid #ffffff17;border-radius:50%;box-shadow:0 0 0 55px #ffffff05,0 0 0 110px #ffffff04}
+.page-intro .tag{color:#c4d4e1;position:relative;z-index:1}
+.page-intro h1{position:relative;z-index:1;color:#fff;font-size:clamp(55px,6.6vw,82px);letter-spacing:-.08em}
+.page-intro h1 em{color:var(--teal)}
+.page-intro>p{position:relative;z-index:1;color:#b7c7d8;font-size:15px;max-width:680px}
+.solutions{padding-top:85px;padding-bottom:85px}
+.solutions>article{padding:46px 0;border-color:#e2e8ed}
+.solution-main h2{font-size:34px;letter-spacing:-.06em}.solution-main>svg{color:#79b64a}
+.solution-details div{font-size:12px;line-height:1.6}.solution-details svg{color:#76ae48}
+.industries{padding-top:85px;padding-bottom:85px;gap:12px;background:#f1f4f6}
+.industries article{border:1px solid #e2e8ed;min-height:255px;padding:30px;border-radius:3px;transition:.25s}
+.industries article:hover{transform:translateY(-5px);box-shadow:0 18px 35px #0b1b3010;border-color:#a6c98b}
+.industries h2{font-size:23px;letter-spacing:-.04em}
+.engagement{padding-top:110px;padding-bottom:110px}
+.about{padding-top:110px;padding-bottom:110px}
+.about-process{padding-top:90px;padding-bottom:90px}
+.contact{padding-top:105px;padding-bottom:105px}
+.contact-panel{background:#f0f4f6;border:1px solid #e0e7eb}
+.callout{padding:85px 10%;background:#4267f5}
+.callout .tag{color:#e1e9ff}.callout .tag i{background:var(--teal)}
+.callout h2{font-size:clamp(42px,4.7vw,62px)}.callout h2 em{color:#c4fa8c}
+.callout .button{background:#c4fa8c;color:#142d3f}
+.footer{background:#081728;padding-top:55px}.footer .brand-icon{color:#9ab8ff}.footer .brand-icon span{color:var(--teal)}
+.footer-links a:hover{color:var(--teal)}
+@media(max-width:900px){.hero{min-height:700px}.brand-strip{flex-wrap:wrap}.proof{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:650px){
+ .header{height:72px}.hero{padding:125px 7% 80px;min-height:880px}.hero h1{font-size:clamp(49px,12vw,68px)}.hero-art{min-height:340px}.art-canvas{width:290px}.art-core{width:86px;height:86px;font-size:34px}
+ .brand-strip{justify-content:flex-start;gap:13px;padding:20px 7%}.brand-strip span{width:100%}.brand-strip b{font-size:10px}
+ .proof{grid-template-columns:1fr 1fr}.position,.model,.cap-preview,.sector-preview,.outcomes,.solutions,.industries,.engagement,.about,.about-process,.contact{padding-left:7%;padding-right:7%}
+ .model-grid article{min-height:275px}.model-bottom{gap:12px}
+ .page-intro{padding:135px 7% 60px}.page-intro h1{font-size:clamp(46px,11vw,62px)}
+ .industries{grid-template-columns:1fr 1fr}.industries article{min-height:225px}
+ .callout{padding:60px 7%}.footer{padding-left:7%;padding-right:7%}
+}
