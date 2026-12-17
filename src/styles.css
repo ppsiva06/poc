@@ -1956,3 +1956,143 @@ body:has(.mega-nav.open){overflow:hidden!important}
 .capability-row:nth-child(2n),.industry-editorial-list>a:nth-child(2n){--reveal-delay:75ms}
 @media(max-width:700px){.scroll-reveal.reveal-from-left{transform:translate3d(-16px,10px,0)}.scroll-reveal.reveal-from-right{transform:translate3d(16px,10px,0)}.scroll-reveal.reveal-from-bottom{transform:translate3d(0,20px,0)}.scroll-reveal{transition-duration:.58s}}
 @media(prefers-reduced-motion:reduce){.scroll-reveal,.scroll-reveal.reveal-from-left,.scroll-reveal.reveal-from-right,.scroll-reveal.reveal-from-bottom{opacity:1!important;transform:none!important;transition:none!important;will-change:auto!important}}
+
+/* Work page responsive card alignment repair.
+   Keep the accent rule outside the text gutter and give every content row
+   a consistent inset so labels, headings and descriptions never touch edges. */
+.mega-projects{
+  box-sizing:border-box!important;
+  width:100%!important;
+  padding:clamp(34px,5vw,72px) clamp(20px,6vw,96px)!important;
+}
+.mega-projects article{
+  box-sizing:border-box!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:stretch!important;
+  width:100%!important;
+  min-width:0!important;
+  margin:0 0 16px!important;
+  padding:clamp(22px,3vw,36px)!important;
+  border:1px solid #dce7eb!important;
+  border-left:4px solid #08aabd!important;
+  background:#fff!important;
+  overflow:hidden!important;
+}
+.mega-projects .mega-project-top{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) 20px!important;
+  align-items:center!important;
+  gap:16px!important;
+  width:100%!important;
+  min-width:0!important;
+  margin:0 0 18px!important;
+  line-height:1.5!important;
+  overflow-wrap:anywhere!important;
+}
+.mega-projects .mega-project-top span{
+  display:block!important;
+  min-width:0!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+}
+.mega-projects .mega-project-top svg{
+  display:block!important;
+  position:static!important;
+  justify-self:end!important;
+  flex:none!important;
+}
+.mega-projects article h2{
+  width:100%!important;
+  max-width:900px!important;
+  margin:0 0 14px!important;
+  padding:0!important;
+  font-size:clamp(21px,2.7vw,32px)!important;
+  line-height:1.2!important;
+  letter-spacing:-.035em!important;
+  overflow-wrap:break-word!important;
+  hyphens:auto!important;
+}
+.mega-projects article p{
+  width:100%!important;
+  max-width:780px!important;
+  margin:0!important;
+  font-size:clamp(13px,1.2vw,15px)!important;
+  line-height:1.75!important;
+  overflow-wrap:break-word!important;
+}
+.mega-projects .mega-project-bottom{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+  align-items:start!important;
+  gap:14px 24px!important;
+  width:100%!important;
+  min-width:0!important;
+  margin:22px 0 0!important;
+  padding:16px 0 0!important;
+  border-top:1px solid #e3ebef!important;
+}
+.mega-projects .mega-project-bottom small,
+.mega-projects .mega-project-bottom b{
+  display:block!important;
+  min-width:0!important;
+  margin:0!important;
+  line-height:1.6!important;
+  overflow-wrap:anywhere!important;
+}
+.mega-projects .mega-project-bottom b{text-align:right!important}
+.mega-disclaimer{
+  box-sizing:border-box!important;
+  padding:0 clamp(20px,6vw,96px) 32px!important;
+  line-height:1.7!important;
+}
+@media(max-width:700px){
+  .mega-projects{
+    padding:28px 16px 22px!important;
+  }
+  .mega-projects article{
+    padding:22px 18px!important;
+    margin:0 0 14px!important;
+    border-left-width:3px!important;
+  }
+  .mega-projects .mega-project-top{
+    grid-template-columns:minmax(0,1fr) 18px!important;
+    gap:10px!important;
+    margin-bottom:15px!important;
+    font-size:9px!important;
+    letter-spacing:.08em!important;
+  }
+  .mega-projects article h2{
+    margin:0 0 12px!important;
+    font-size:clamp(21px,5.8vw,27px)!important;
+    line-height:1.22!important;
+    letter-spacing:-.035em!important;
+  }
+  .mega-projects article p{
+    font-size:13px!important;
+    line-height:1.7!important;
+  }
+  .mega-projects .mega-project-bottom{
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:9px!important;
+    margin-top:17px!important;
+    padding-top:13px!important;
+  }
+  .mega-projects .mega-project-bottom small{
+    font-size:9px!important;
+    line-height:1.6!important;
+  }
+  .mega-projects .mega-project-bottom b{
+    text-align:left!important;
+    font-size:12px!important;
+    line-height:1.55!important;
+  }
+  .mega-disclaimer{
+    padding:0 20px 26px!important;
+    font-size:10px!important;
+  }
+}
+@media(max-width:380px){
+  .mega-projects{padding-left:12px!important;padding-right:12px!important}
+  .mega-projects article{padding:19px 15px!important}
+}
