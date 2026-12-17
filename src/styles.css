@@ -1822,3 +1822,35 @@ body:has(.mega-nav.open){overflow:hidden!important}
   color:#fff!important;background:#075bb8!important;
 }
 .mega-cta.light{background:#eaf7f8!important;color:#064b78!important;border:1px solid #b9dce3!important}
+
+/* Contrast repair: the closing CTA intentionally uses a light button on navy.
+   Keep its label and arrow dark; keep blue primary CTAs white-on-blue. */
+.international-cta .mega-cta,
+.mega-final .mega-cta.light{
+  display:inline-flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:12px!important;
+  min-height:50px!important;
+  padding:14px 20px!important;
+  background:#ffffff!important;
+  color:#073b60!important;
+  border:1px solid #ffffff!important;
+  opacity:1!important;
+  visibility:visible!important;
+  text-shadow:none!important;
+}
+.international-cta .mega-cta svg,
+.mega-final .mega-cta.light svg{color:#073b60!important;stroke:#073b60!important}
+.industry-editorial .mega-cta,
+.industry-editorial .mega-cta:not(.light),
+.capability-heading .mega-cta:not(.light){
+  background:#075bb8!important;
+  color:#ffffff!important;
+  border:1px solid #075bb8!important;
+  opacity:1!important;
+  visibility:visible!important;
+  text-shadow:none!important;
+}
+.industry-editorial .mega-cta svg,
+.capability-heading .mega-cta:not(.light) svg{color:#ffffff!important;stroke:#ffffff!important}
