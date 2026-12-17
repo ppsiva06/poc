@@ -1299,6 +1299,8 @@ body{font-family:var(--ms-font);color:var(--ms-ink);-webkit-font-smoothing:antia
  .mega-nav>a span{font-size:16px}
  .mega-nav-bottom{padding-bottom:25px}
 
+}
+
 /* Mobile navigation correction: full-viewport right-to-left drawer.
    The previous 88vw panel exposed a strip of the page and allowed the
    header branding to visually collide with the first navigation row. */
@@ -1487,8 +1489,6 @@ body{font-family:var(--ms-font);color:var(--ms-ink);-webkit-font-smoothing:antia
   .mega-header .mega-nav-bottom { display:none!important; }
 }
 
-}
-
 
 /* Supplied MegSoft identity: use the actual brand artwork asset in every Brand instance. */
 .logo-brand{min-width:0!important;gap:0!important}
@@ -1503,4 +1503,117 @@ body{font-family:var(--ms-font);color:var(--ms-ink);-webkit-font-smoothing:antia
 }
 @media(prefers-reduced-motion:reduce){
  .mega-nav,.mega-nav.open{transition:none!important}
+}
+
+
+/* Responsive QA pass — apply layout rules at the actual viewport breakpoints. */
+*,*::before,*::after{box-sizing:border-box}
+img,svg,video,canvas{max-width:100%}
+.mega-site{min-width:0;width:100%;overflow-x:clip}
+.mega-site main,.mega-site section,.mega-site article,.mega-site header,.mega-site footer{min-width:0}
+.mega-site p,.mega-site h1,.mega-site h2,.mega-site h3,.mega-site a,.mega-site small,.mega-site b{overflow-wrap:anywhere}
+.hero-new-copy,.hero-new-visual,.hero-new-main>*,.mega-page-hero>*{min-width:0}
+.mega-projects article{grid-template-columns:minmax(0,.75fr) minmax(0,1.15fr) minmax(0,1fr)}
+.mega-project-bottom{min-width:0}
+.mega-project-bottom small,.mega-project-bottom b{overflow-wrap:anywhere}
+@media(max-width:1000px){
+ .mega-projects article{grid-template-columns:minmax(0,.65fr) minmax(0,1fr) minmax(0,1fr);gap:18px}
+ .mega-header-label{display:none}
+ .mega-header{gap:18px}
+}
+@media(max-width:700px){
+ .mega-utility{min-height:30px;padding:7px 5%;gap:8px}
+ .mega-header{height:76px;padding:0 5%;gap:10px}
+ .mega-header .megsoft-original-logo{width:clamp(185px,56vw,245px);max-height:54px}
+ .mega-menu{flex:0 0 auto;min-width:76px;height:42px;padding:0 9px}
+ .mega-hero-new{padding:0 6% 0!important;min-height:0!important}
+ .hero-new-kicker{display:flex;flex-wrap:wrap;gap:8px 14px;padding-top:23px;font-size:7px!important;line-height:1.5}
+ .hero-new-main{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:25px!important;padding:34px 0 28px!important}
+ .hero-new-copy h1{max-width:12ch;font-size:clamp(39px,10.8vw,55px)!important;line-height:1.04!important;letter-spacing:-.065em!important}
+ .hero-new-copy>p{max-width:48ch;font-size:14px!important;line-height:1.7!important}
+ .hero-new-actions{display:flex;flex-wrap:wrap;align-items:center;gap:13px}
+ .hero-new-actions .mega-cta{max-width:100%;min-height:52px;padding:14px 16px;font-size:12px}
+ .hero-new-trust{display:flex;flex-wrap:wrap;gap:12px 16px;margin-top:24px!important}
+ .hero-new-trust>i{display:none}
+ .hero-new-trust span{min-width:calc(33.333% - 12px)}
+ .hero-new-visual{width:100%;min-height:300px!important;padding:14px!important}
+ .hero-visual-stage{height:255px!important;max-width:100%}
+ .hero-stage-card{width:min(42vw,150px)!important;min-height:82px;padding:9px!important}
+ .hero-stage-card small{font-size:8px;line-height:1.35}
+ .hero-stage-card b{font-size:10px}
+ .hero-new-bottom{grid-template-columns:1fr 1fr!important;gap:10px!important;font-size:7px!important;line-height:1.5;padding:15px 0 18px!important}
+ .brand-proof{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px;padding:24px 6%!important}
+ .brand-proof-lead,.brand-proof-mark{grid-column:1/-1}
+ .brand-proof>div{min-width:0;padding-left:0}
+ .brand-proof>div strong{font-size:24px}
+ .editorial-intro{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:22px!important;padding:62px 6%!important}
+ .editorial-copy h2,.capability-heading h2,.delivery-copy h2,.work-editorial-head h2,.industry-editorial h2{font-size:clamp(32px,9vw,43px)!important;line-height:1.08}
+ .editorial-aside{padding:0!important}
+ .business-audience{grid-template-columns:minmax(0,1fr)!important;gap:24px!important;padding:62px 6%!important}
+ .business-audience-head h2{font-size:clamp(32px,9vw,43px);line-height:1.08}
+ .business-audience-list{grid-template-columns:minmax(0,1fr)!important}
+ .business-audience-list article{padding:22px 0}
+ .outcome-band{grid-template-columns:minmax(0,1fr)!important;gap:22px;padding:48px 6%!important}
+ .capability-editorial,.delivery-editorial,.industry-editorial{grid-template-columns:minmax(0,1fr)!important;gap:28px!important;padding:62px 6%!important}
+ .capability-row{grid-template-columns:24px minmax(0,1fr) 18px 14px!important;gap:8px!important}
+ .delivery-visual{min-width:0;min-height:280px!important;padding:16px!important}
+ .delivery-steps{min-width:0;gap:5px}
+ .delivery-steps>div{min-width:0}
+ .delivery-steps>div small{overflow-wrap:anywhere}
+ .work-editorial{padding:62px 6%!important}
+ .work-editorial-head{display:block!important}
+ .work-feature{grid-template-columns:minmax(0,1fr)!important}
+ .work-feature-art{min-width:0;min-height:210px;padding:15px}
+ .work-flow{display:grid;grid-template-columns:minmax(0,1fr) 12px minmax(0,1fr);gap:7px;align-items:center}
+ .work-flow>svg:nth-of-type(2){display:none}
+ .work-flow div{min-width:0;overflow-wrap:anywhere}
+ .work-feature-copy{min-width:0;padding:22px}
+ .work-secondary{grid-template-columns:minmax(0,1fr)!important;gap:0}
+ .industry-editorial-list a{grid-template-columns:24px minmax(0,1fr) 18px;gap:9px}
+ .industry-editorial-list a>small{grid-column:2}
+ .mega-page-hero{padding:66px 6% 48px!important}
+ .mega-page-hero h1{font-size:clamp(34px,9.5vw,48px)!important;line-height:1.08;letter-spacing:-.055em}
+ .mega-page-hero p{font-size:14px;line-height:1.7}
+ .mega-services,.mega-model,.mega-industries,.mega-why,.mega-about,.mega-contact{grid-template-columns:minmax(0,1fr)!important;gap:26px!important;padding:58px 6%!important}
+ .mega-service-grid{grid-template-columns:minmax(0,1fr)!important}
+ .mega-service-grid article{min-height:0;padding:22px}
+ .mega-engagement{grid-template-columns:minmax(0,1fr)!important;padding:45px 6%!important}
+ .mega-engagement article{min-width:0;padding:22px!important}
+ .mega-engagement h2{font-size:clamp(27px,7vw,36px)}
+ .mega-process{padding:55px 6%!important}
+ .mega-process>div{grid-template-columns:minmax(0,1fr)!important;gap:16px}
+ .mega-process>div article{display:grid;grid-template-columns:35px minmax(0,1fr);column-gap:12px;align-items:start}
+ .mega-process>div article>b{grid-row:1/3}
+ .mega-process>div article h3,.mega-process>div article p{margin:0 0 5px}
+ .mega-industries-page{grid-template-columns:minmax(0,1fr)!important;padding:45px 6%!important}
+ .mega-industries-page article{min-height:0!important;padding:22px!important}
+ .mega-projects{padding:48px 6%!important}
+ .mega-projects article{grid-template-columns:minmax(0,1fr)!important;gap:12px!important;padding:23px 0}
+ .mega-project-top{display:flex;justify-content:space-between;gap:12px}
+ .mega-projects article h2{font-size:24px;line-height:1.15;margin:0}
+ .mega-project-bottom{display:flex;flex-direction:column;align-items:flex-start;gap:9px}
+ .mega-about-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+ .mega-principles>div{grid-template-columns:minmax(0,1fr)!important}
+ .mega-tech,.mega-final{padding:55px 6%!important}
+ .mega-tech>div{display:flex;flex-wrap:wrap;gap:8px}
+ .mega-contact-panel{padding:20px!important}
+ .mega-footer{padding:42px 6% 20px!important}
+ .mega-footer-main{grid-template-columns:minmax(0,1fr)!important;gap:25px!important}
+ .mega-footer-main>div:first-child{grid-column:auto}
+ .mega-footer-bottom{font-size:8px;line-height:1.5}
+ .international-cta{grid-template-columns:minmax(0,1fr)!important;gap:22px;padding:58px 6%!important}
+ .mega-final h2,.international-cta h2{font-size:clamp(34px,9vw,46px);line-height:1.08}
+}
+@media(max-width:380px){
+ .mega-header .megsoft-original-logo{width:clamp(165px,52vw,195px)}
+ .mega-menu{min-width:68px;font-size:8px}
+ .hero-new-copy h1{font-size:clamp(35px,10vw,42px)!important}
+ .hero-new-visual{min-height:265px!important}
+ .hero-visual-stage{height:225px!important}
+ .mega-about-facts{grid-template-columns:1fr 1fr}
+}
+@media(min-width:701px) and (max-width:1100px){
+ .mega-projects article{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr)!important}
+ .mega-project-bottom{grid-column:2}
+ .mega-industries-page{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
